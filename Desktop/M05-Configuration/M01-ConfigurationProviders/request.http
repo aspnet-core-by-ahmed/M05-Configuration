@@ -1,0 +1,59 @@
+@baseURL = https://localhost:7173
+
+
+### GET Environment Variable , APISECRETKEY is OS LEVEL
+GET {{baseURL}}/APISECRETKEY
+
+
+###
+
+
+### GET Environment Variable , ASPNETCORE_ENVIRONMENT is Project LEVEL
+GET {{baseURL}}/ASPNETCORE_ENVIRONMENT
+
+
+### GET Project Environment Variable 
+GET {{baseURL}}/Enable_DEV_CONSOLE
+
+
+### NOT CASE SENSITIVE  , this will run 
+GET {{baseURL}}/enable_dev_console
+
+
+### Command Line Configuration  => dotnet run --APIKEY=ABCD12345  
+GET {{baseURL}}/APIKEY
+
+
+### User Secrets
+
+
+### dotnet user-secret init
+
+
+### dotnet user-secrets set "APIKEY" "ABC123"
+
+
+### to see it on your device
+
+
+### C:\Users\Professor\AppData\Roaming\Microsoft\UserSecrets\35052afd-77ae-403d-bccf-51b528ac04b8
+
+
+### Used in Development Only => local only 
+GET {{baseURL}}/APIKEYBYUSERSECRETS
+
+
+### File configuration 
+GET {{baseURL}}/AppName
+
+
+### Custom JSON file config
+GET {{baseURL}}/ServiceName
+
+
+### Custom INI File Config
+Get {{baseURL}}/ini/General:AppHostProvider
+
+
+### In Memory Config
+GET {{baseURL}}/MaxConnections

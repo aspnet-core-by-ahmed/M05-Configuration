@@ -1,0 +1,45 @@
+@baseUrl = https://localhost:7210
+
+
+### GET Single Value , IConfiguration[key] => FOUND
+GET {{baseUrl}}/get-value-by-key/ServiceName
+
+
+### NOT FOUND
+POST {{baseUrl}}/get-value-by-key/ConnectionStrings
+
+
+### NOT FOUND
+PUT {{baseUrl}}/get-value-by-key/AppSettings
+
+
+### not Found
+PUT {{baseUrl}}/get-value-by-key/DefaultConnection
+
+
+### Found 
+PUT {{baseUrl}}/get-value-by-key/ConnectionStrings:DefaultConnection
+
+
+### Found 
+GET {{baseUrl}}/get-value-by-path/AppSettings:OpenAt
+
+
+### Extension Methods By ASP NET CORE => IConfiguration.GetConnectionString(<<name>>)
+GET {{baseUrl}}/get-connection-string
+
+
+### Get Value 
+GET {{baseUrl}}/get-value/AppSettings:OpenAt
+
+
+###
+GET {{baseUrl}}/get-value/ServiceName
+
+
+### GET get bind section value and returns the object 
+GET {{baseUrl}}/get
+
+
+### GET bind section value and avoid creating a new object 
+GET {{baseUrl}}/bind
